@@ -1,6 +1,12 @@
+# Atelier régression linéaire multiple
 
-## Présentation du cas d'usage
 
+
+## Cas d'usage
+
+Maîtriser le microclimat des collections
+
+Présentation : Regression_lineaire_Conservation.pptx
 
 ## Données
 
