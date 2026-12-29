@@ -21,8 +21,13 @@
 - Source : [Régression linéaire](https://www.interactive-ml.com/linear-regression.html) 
 
 Ajustez les curseurs Slope (pente) et Intercept (biais) pour trouver le modèle linéaire optimal.
-   
-   ![Régression linéaire](https://github.com/altomator/Formation_IA/blob/main/ateliers/img/mse.png)
+
+
+   - Source : [Perte](https://developers.google.com/machine-learning/crash-course/linear-regression/parameters-exercise?hl=fr) 
+
+Ajustez les curseurs Weight (pente) et Bias (biais) et évaluez la valeur de perte.
+
+   ![Perte](https://github.com/altomator/Formation_IA/blob/main/ateliers/img/mse.png)
 
    
 
