@@ -42,8 +42,8 @@ Interprétation :
 - Lecture métier des coefficients : Le modèle permet de quantifier qu'un groupe de 100 visiteurs augmente l'humidité relative d'environ +8,5 %, tandis que l'activation du système CVC la réduit d'environ -4,5 %.
 - Aide à la décision (jauge critique) : Le seuil en pointillés à 55 % HR (norme courante pour les œuvres sur papier ou bois) montre comment transformer une prédiction continue en alerte opérationnelle (ex. : limiter la jauge de visiteurs les jours de forte pluie).
 - Limites de la linéarité : 
--- inertie thermique des bâtiments anciens (nécessité d'introduire des variables décalées dans le temps / lag features comme l'humidité à \(t-1\)) 
--- non-linéarité lorsque le système CVC sature.
+  - inertie thermique des bâtiments anciens (nécessité d'introduire des variables décalées dans le temps / lag features comme l'humidité à \(t-1\)) 
+  - non-linéarité lorsque le système CVC sature.
 
 
 
