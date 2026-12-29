@@ -8,6 +8,8 @@ Maîtriser le microclimat des collections
 
 Présentation : Regression_lineaire_Conservation.pptx
 
+![humidité relative](reg_lin_multiple.jpg "Prédiction humidité relative") 
+
 ## Données
 
 Le jeu de données contient 200 relevés horaires simulés pour une salle d'exposition sensible (ex. : fonds graphiques ou textiles), incluant :
@@ -21,10 +23,13 @@ Le jeu de données contient 200 relevés horaires simulés pour une salle d'expo
 ## Code 
 
 1. Exploration des données
+
 Notebook : 1_Exploration_Multidimensionnelle_Humidite.ipynb
 
 2. Régression linéaire
+   
 Script : prediction.py
+
 Notebook : 2_Conservation_Preventive.ipynb
 
 Le code couvre :
