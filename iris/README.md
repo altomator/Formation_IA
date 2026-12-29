@@ -2,6 +2,10 @@
 
 ## Données
 
+Cet ensemble de données comprend les longueurs des pétales et des sépales de trois espèces différentes d'iris (Setosa, Versicolour et Virginica), stockées dans un tableau numpy.ndarray de 150 x 4.
+Télécharger le [dataset)(https://scikit-learn.org/1.4/auto_examples/datasets/plot_iris_dataset.html)
+
+
 Dataset “Iris” :  4 valeurs continues (largeur et longueur de pétale et de sépale) 
 [[5.1 3.5 1.4 0.2]
  [4.9 3.  1.4 0.2]
@@ -11,7 +15,11 @@ Dataset “Iris” :  4 valeurs continues (largeur et longueur de pétale et de 
  [5.4 3.9 1.7 0.4] …
 ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
 
-1 espèce d’iris (parmi 3)
+1 espèce d’iris (parmi 3) indexé par valeur 0 à 2 :
 [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2]
+
+Noms des espèces : 
 ['setosa' 'versicolor' 'virginica']
-150 lignes
+
+## Notebook
+
