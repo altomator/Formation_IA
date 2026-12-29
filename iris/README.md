@@ -1,6 +1,6 @@
 # Atelier : matrice de confusion 
 
-Outils : Scikit + JupyterLite
+Outils : Scikit, matplotlib
 
 ## Données
 
@@ -33,6 +33,13 @@ Noms des espèces :
 ['setosa' 'versicolor' 'virginica']
 `
 
-## Notebook
+## Notebooks
 
+### Visualisation des données
+
+Script : plot_iris_dataset.ipynb
+
+### Régression logistique
+
+Script : plot_confusion_matrix.ipynb
 
