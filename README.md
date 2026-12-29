@@ -23,7 +23,7 @@
 Ajustez les curseurs Slope (pente) et Intercept (biais) pour trouver le modèle linéaire optimal.
 
 
-   - Source : [Perte](https://developers.google.com/machine-learning/crash-course/linear-regression/parameters-exercise?hl=fr) 
+- Source : [Perte](https://developers.google.com/machine-learning/crash-course/linear-regression/parameters-exercise?hl=fr) 
 
 Ajustez les curseurs Weight (pente) et Bias (biais) et évaluez la valeur de perte.
 
