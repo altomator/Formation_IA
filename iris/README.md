@@ -1,4 +1,6 @@
-# 
+# Atelier : matrice de confusion 
+
+Outils : Scikit + JupyterLite
 
 ## Données
 
