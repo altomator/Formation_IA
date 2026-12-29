@@ -39,7 +39,7 @@ Noms des espèces :
 
 Script : plot_iris_dataset.ipynb
 
-### Régression logistique
+### Régression logistique et calcul de la matrice de confusion
 
 Script : plot_confusion_matrix.ipynb
 
