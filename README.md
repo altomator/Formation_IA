@@ -32,6 +32,8 @@ Ajustez les curseurs Weight (pente) et Bias (biais) et évaluez la valeur de per
 
 ## Régression linéaire multiple
 
+<i>Section "A. Apprentissage machine" du support de cours</i>
+
 Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/regression_lineaire).
 
 ## Seuil de classification 
