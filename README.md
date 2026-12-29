@@ -29,7 +29,10 @@ Ajustez les curseurs Weight (pente) et Bias (biais) et évaluez la valeur de per
 
    ![Perte](https://github.com/altomator/Formation_IA/blob/main/ateliers/img/mse.png)
 
-   
+
+## Régression linéaire multiple
+
+Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/regression_lineaire).
 
 ## Seuil de classification 
 
