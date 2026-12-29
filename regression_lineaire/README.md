@@ -1,0 +1,38 @@
+
+## Présentation du cas d'usage
+
+## Données
+
+Le jeu de données contient 200 relevés horaires simulés pour une salle d'exposition sensible (ex. : fonds graphiques ou textiles), incluant :
+- le nombre de visiteurs (nb_visiteurs), 
+- la température extérieure (temp_exterieure_c), 
+- l'humidité extérieure (humidite_exterieure_pct), 
+- l'état du système de climatisation/déshumidification (cvc_actif : 0 ou 1) 
+- et la variable cible à prédire : le taux d'humidité relative intérieure (humidite_relative_salle_pct)
+
+
+## Code 
+
+1. Exploration des données
+Notebook : 1_Exploration_Multidimensionnelle_Humidite.ipynb
+
+2. Régression linéaire
+Script : prediction.py
+Notebook : 2_Conservation_Preventive.ipynb
+
+Le code couvre :
+- l'entraînement d'une régression linéaire multiple 
+- l'évaluation statistique (R^2, RMSE, MAE), 
+- l'extraction des coefficients pour l'interprétabilité métier 
+- la génération de graphiques de diagnostic (valeurs réelles vs prédites et analyse des résidus)
+
+Interprétation : 
+• Lecture métier des coefficients : Le modèle permet de quantifier qu'un groupe de 100 visiteurs augmente l'humidité relative d'environ +8,5 %, tandis que l'activation du système CVC la réduit d'environ -4,5 %.
+• Aide à la décision (jauge critique) : Le seuil en pointillés à 55 % HR (norme courante pour les œuvres sur papier ou bois) montre comment transformer une prédiction continue en alerte opérationnelle (ex. : limiter la jauge de visiteurs les jours de forte pluie).
+• Limites de la linéarité : 
+* inertie thermique des bâtiments anciens (nécessité d'introduire des variables décalées dans le temps / lag features comme l'humidité à \(t-1\)) 
+* non-linéarité lorsque le système CVC sature.
+
+
+
+
