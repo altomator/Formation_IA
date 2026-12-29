@@ -39,11 +39,18 @@ Noms des espèces :
 
 D'après le [notebook](https://scikit-learn.org/1.4/auto_examples/datasets/plot_iris_dataset.html)
 
-Script : plot_iris_dataset.ipynb
+*Script* : plot_iris_dataset.ipynb
+
+ ![Visualisation des variables pétale (longueur, largeur)](https://github.com/altomator/Formation_IA/blob/main/iris/petal.png)
+  
+> L'espèce Setosa est caractérisée par une petite taille de pétales.
 
 ### Régression logistique et calcul de la matrice de confusion
 
 D'après le [notebook](https://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html)
 
-Script : plot_confusion_matrix.ipynb
+*Script* : plot_confusion_matrix.ipynb
 
+![Visualisation de la matrice de confusion](https://github.com/altomator/Formation_IA/blob/main/iris/matrice.png)
+
+> Interprétation : confusion du modèle entre les espèces versicolor et virginica.
