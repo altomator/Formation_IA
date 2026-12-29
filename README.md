@@ -12,17 +12,19 @@
 
 ***
 
-# Introduction
+# Apprentissage supervisé
 
 ## Régression linéaire et perte 
 
 <i>Section "A. Apprentissage machine" du support de cours</i>
 
-- Source : [Régression linéaire](https://developers.google.com/machine-learning/crash-course/linear-regression/parameters-exercise?hl=fr) (developers.google.com)
+- Source : [Régression linéaire](https://www.interactive-ml.com/linear-regression.html) 
 
-Ajustez les curseurs Poids et Biais pour trouver le modèle linéaire qui minimise la perte MSE (_Mean squared error_).
+Ajustez les curseurs Slope (pente) et Intercept (biais) pour trouver le modèle linéaire optimal.
    
    ![Régression linéaire](https://github.com/altomator/Formation_IA/blob/main/ateliers/img/mse.png)
+
+   
 
 ## Seuil de classification 
 
