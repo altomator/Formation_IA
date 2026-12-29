@@ -26,6 +26,12 @@ Le jeu de données contient 200 relevés horaires simulés pour une salle d'expo
 
 *Notebook* : 1_Exploration_Multidimensionnelle_Humidite.ipynb
 
+Le code produit :
+- Vue d'ensemble univariée (grille de 6 graphiques) : Distributions de chaque capteur, équilibre des régimes du système CVC et proportion de relevés franchissant le seuil critique de 55 % HR.
+- Matrice des relations croisées (Pairplot) : Visualisation simultanée de toutes les corrélations deux à deux en distinguant l'état du système CVC par couleur.
+- Interactions 3D et 4D : Violin plots divisés croisant tranches d'affluence et état du CVC, accompagnés d'un graphique à bulles 4 dimensions (humidité extérieure, humidité salle, nombre de visiteurs et état CVC).
+- Projection globale par Analyse en Composantes Principales (ACP / Biplot) : Réduction des 5 variables numériques en 2 axes principaux pour visualiser la séparation spatiale entre les relevés « conformes » et « à risque » ainsi que l'orientation des vecteurs de variables.
+ 
 ### 2. Régression linéaire
    
 *Script* : prediction.py
