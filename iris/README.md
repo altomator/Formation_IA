@@ -37,9 +37,13 @@ Noms des espèces :
 
 ### Visualisation des données
 
+D'après le [notebook](https://scikit-learn.org/1.4/auto_examples/datasets/plot_iris_dataset.html)
+
 Script : plot_iris_dataset.ipynb
 
 ### Régression logistique et calcul de la matrice de confusion
+
+D'après le [notebook](https://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html)
 
 Script : plot_confusion_matrix.ipynb
 
