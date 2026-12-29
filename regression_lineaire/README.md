@@ -1,10 +1,10 @@
-# Atelier régression linéaire multiple
+# Atelier : Régression linéaire multiple
 
 
 
-## Cas d'usage
+## Cas d'usage : conservation préventive (archives, bibliothèques, musées)
 
-Maîtriser le microclimat des collections
+Maîtriser le microclimat des collections :  prédire le taux d'humidité relative dans une salle d'exposition ou une réserve en fonction de la température extérieure, du nombre de visiteurs présents dans la pièce (qui dégagent de la chaleur et de l'humidité) et d’autres facteurs.
 
 *Présentation* : Regression_lineaire_Conservation.pptx
 
