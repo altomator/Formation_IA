@@ -35,7 +35,7 @@
 
 ##  Entrainement d'un Perceptron multicouche 
 
-<i>Section "C. Apprentissage machine" du support de cours</i>
+<i>Section "D. Apprentissage profond" du support de cours</i>
 
 Etudier le processus d'entrainement d'un Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
 - Problème = classification
