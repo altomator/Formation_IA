@@ -1,6 +1,6 @@
 # Atelier Perceptron
 
-## Entrainement d'un perceptron
+## 1. Entrainement d'un Perceptron
 
 1. Etudier pas à pas le processus d'entrainement du Perceptron : [Démo web Loria](https://mlweb.loria.fr/book/en/perceptron.html)
 
@@ -31,7 +31,7 @@
    ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.png)
 
 
-## Perceptron multicouche (avec keras)
+##  Entrainement d'un Perceptron multicouche 
 
 <i>Section "C. Apprentissage machine" du support de cours</i>
 
@@ -45,7 +45,7 @@ Etudier le processus d'entrainement d'un Perceptron avec les paramètres suivant
   - concentriques
 
 
-<b>Atelier Python : Perceptron multicouche </b>
+<b>Atelier Python : Entrainement d'un Perceptron multicouche avec keras </b>
 - [github](https://github.com/altomator/Formation_IA/tree/main/perceptron)
 - Source : [Iris Neural Network](https://github.com/damiannolan/iris-neural-network/blob/master/iris-neural-network.ipynb)
 
