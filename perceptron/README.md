@@ -23,11 +23,13 @@
   - 0 couche cachée
   - Activation = Linear
 - Données :
-  - Dataset linéairement séparable (gaussien)
+  - Dataset linéairement séparable ("gaussien")
   - Bruit = 0
 
    ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.png)
 
+> Ajouter du bruit dans les données (*noise* = 50%). Que se passe-t-il ?
+> 
 > Que se passe-t-il avec le jeu de données "Circle" ?
 
 
