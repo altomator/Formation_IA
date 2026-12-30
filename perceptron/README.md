@@ -5,12 +5,15 @@
 1. Etudier pas à pas le processus d'entrainement du Perceptron : [Démo web Loria](https://mlweb.loria.fr/book/en/perceptron.html)
 
 - bouton *Step by Step* : un point de donnée est utilisé pour l'entrainement
-- bouton *Complete Epoch* : un ensemble de points de donnée est consommé
-- bouton *Run till convergence* : le processus complet d'entrainement est lancé
+- bouton *Complete Epoch* : tous les points de donnée sont consommés
+- bouton *Run till convergence* : le processus complet d'entrainement est lancé (plusieurs "epochs"). Il s'arrête si les paramaètres appris n'ont pas changé durant le dernier epoch ou si une limite d'epochs est atteinte (ici 100).
 - *Reset* pour recommencer.
 
 ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.jpg)
-  
+
+> Lancer l'entrainement avec les données initiales
+> Ajouter des points de données de manière à ce que les données ne soient plus séparables. Que se passe-t-il ?
+   
 2. Etudier le processus d'entrainement du Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
    
 - Problème = classification
