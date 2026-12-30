@@ -81,8 +81,6 @@ Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/reg
 > Interprétation : confusion du modèle entre les espèces versicolor et virginica.
 
 
-# Apprentissage supervisé
-
 ## Arbre de décision
 
 <i>Section "C. Apprentissage machine" du support de cours</i>
@@ -96,12 +94,14 @@ Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/arb
 
 <i>Section "C. Apprentissage machine" du support de cours</i>
 
+<i>Section "D. Apprentissage profond" du support de cours</i>
+
 Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/perceptron)
 
 
 ##  Réseaux de neurones convolutifs (CNN) 
 
-<i>Section "D. Comprendre les images" du support de cours</i>
+<i>Section "E. Comprendre les images" du support de cours</i>
 
 Etudier l'architecture du réseau et la couche de sortie (_softmax_) : [Démo web CNN](https://poloclub.github.io/cnn-explainer/)
 
