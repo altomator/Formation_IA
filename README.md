@@ -96,7 +96,7 @@ Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/arb
 
 <i>Section "C. Apprentissage machine" du support de cours</i>
 
-Voir l'
+Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/perceptron)
 
 
 ##  Réseaux de neurones convolutifs (CNN) 
