@@ -13,7 +13,7 @@
    
 - Problème = classification
 - Paramètres :  
-  - 2 entrées
+  - 2 entrées X1 et X2
   - 0 couche cachée
   - Activation = Linear
 - Données :
