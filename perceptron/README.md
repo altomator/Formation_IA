@@ -1,0 +1,50 @@
+# Atelier Perceptron
+
+## Entrainement d'un perceptron
+
+1. Etudier pas à pas le processus d'entrainement du Perceptron : [Démo web Loria](https://mlweb.loria.fr/book/en/perceptron.html)
+
+2. Etudier le processus d'entrainement du Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
+   
+- Problème = classification
+- Paramètres :  
+  - 2 entrées
+  - 0 couche cachée
+  - Activation = Linear
+- Données :
+  - Dataset linéairement séparable (gaussien)
+  - Bruit = 0
+
+
+
+   ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.png)
+
+
+## Perceptron multicouche (avec keras)
+
+<i>Section "C. Apprentissage machine" du support de cours</i>
+
+Etudier le processus d'entrainement d'un Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
+- Problème = classification
+- Paramètres :
+  - Fonction d’activation RELU ou sigmoïde
+  - 2 entrées
+  - 1 couche cachée, 2 Perceptrons par couche
+- Données :
+  - concentriques
+
+
+<b>Atelier Python : Perceptron multicouche </b>
+- [github](https://github.com/altomator/Formation_IA/tree/main/perceptron)
+- Source : [Iris Neural Network](https://github.com/damiannolan/iris-neural-network/blob/master/iris-neural-network.ipynb)
+
+Entraînement d’un Perceptron multicouche avec Keras : 2 couches cachées
+
+   ![Réseau](https://github.com/altomator/Formation_IA/blob/main/perceptron/reseau.png)
+
+1. Télécharger le notebook.
+2. Le charger dans Google Colab.
+3. Etudier la construction du réseau de neurones. 
+4. Produire la matrice de confusion.
+   
+   ![Visualisation de la matrice de confusion](https://github.com/altomator/Formation_IA/blob/main/perceptron/matrice.png)
