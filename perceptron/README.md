@@ -8,7 +8,9 @@
 - bouton *Complete Epoch* : un ensemble de points de donnée est consommé
 - bouton *Run till convergence* : le processus complet d'entrainement est lancé
 - *Reset* pour recommencer.
- 
+
+![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.jpg)
+  
 2. Etudier le processus d'entrainement du Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
    
 - Problème = classification
