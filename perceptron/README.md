@@ -6,7 +6,7 @@
 
 - bouton *Step by Step* : un point de donnée est utilisé pour l'entrainement
 - bouton *Complete Epoch* : tous les points de donnée sont consommés
-- bouton *Run till convergence* : le processus complet d'entrainement est lancé (plusieurs "epochs"). Il s'arrête si les paramaètres appris n'ont pas changé durant le dernier epoch ou si une limite d'epochs est atteinte (ici 100).
+- bouton *Run till convergence* : le processus complet d'entrainement est lancé (plusieurs *epochs*). Il s'arrête si les paramètres appris n'ont pas changé durant le dernier epoch ou si une limite d'epochs est atteinte (ici 100).
 - *Reset* pour recommencer.
 
 ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.jpg)
