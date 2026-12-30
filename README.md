@@ -131,9 +131,14 @@ Etudier l'architecture du réseau et les processus de convolution : [Démo web C
 
 <i>Section "C. Apprentissage machine" du support de cours</i>
 
+Algorithme K-Means :  minimiser la distance (euclidienne) entre les points de données et le centre de cluster,
+par itération. Algorithme simple mais sensible aux conditions initiales et aux données aberrantes.
+
 Paramétrage de la [démo web](https://clustering-visualizer.web.app/kmeans) :
-- algorithme K-Means
-- outil : pinceau
+- *Select algorithm* : K-Means
+- Ajouter des points de données ou utiliser l'outil Pinceau pour des groupes de points
+- Choisir le nombre de clusters
+- bouton *START*
   
 ![Kmeans](https://github.com/altomator/Formation_IA/blob/main/kmeans/kmeans.png)
 
