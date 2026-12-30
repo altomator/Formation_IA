@@ -11,7 +11,8 @@
 
 ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.jpg)
 
-> Lancer l'entrainement avec les données initiales
+> Lancer l'entrainement avec les données initiales.
+> 
 > Ajouter des points de données de manière à ce que les données ne soient plus séparables. Que se passe-t-il ?
    
 2. Etudier le processus d'entrainement du Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
