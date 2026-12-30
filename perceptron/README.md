@@ -26,9 +26,9 @@
   - Dataset linéairement séparable (gaussien)
   - Bruit = 0
 
-
-
    ![Perceptron](https://github.com/altomator/Formation_IA/blob/main/perceptron/perceptron.png)
+
+> Que se passe-t-il avec le jeu de données "Circle" ?
 
 
 ##  Entrainement d'un Perceptron multicouche 
