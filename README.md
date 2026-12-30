@@ -142,8 +142,9 @@ Paramétrage de la [démo web](https://clustering-visualizer.web.app/kmeans) :
   
 ![Kmeans](https://github.com/altomator/Formation_IA/blob/main/kmeans/kmeans.png)
 
-> Faire vairer le nombre de clusters
-> Visualiser les métriques d'évaluer de la qualité des clusters créés :
+> Faire varier le nombre de clusters.
+> 
+> Visualiser les métriques d'évaluation de la qualité des clusters créés (bouton jaune) :
 > 
 > - variance (inertie intra-classe) : La variance mesure la compacité des clusters, c'est-à-dire à quel point les points d'un même groupe sont proches de leur centre (centroïde). Plus la variance est faible, plus les clusters sont denses et homogènes.
 >  
