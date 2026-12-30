@@ -142,6 +142,13 @@ Paramétrage de la [démo web](https://clustering-visualizer.web.app/kmeans) :
   
 ![Kmeans](https://github.com/altomator/Formation_IA/blob/main/kmeans/kmeans.png)
 
+> Faire vairer le nombre de clusters
+> Visualiser les métriques d'évaluer de la qualité des clusters créés :
+> 
+> - variance (inertie intra-classe) : La variance mesure la compacité des clusters, c'est-à-dire à quel point les points d'un même groupe sont proches de leur centre (centroïde). Plus la variance est faible, plus les clusters sont denses et homogènes.
+>  
+> - score de silhouette : il mesure à la fois la cohésion (proximité au sein d'un même cluster) et la séparation (éloignement par rapport aux autres clusters). Proche de +1 : Le point est très bien classé (proche de son groupe, loin des autres).
+ 
 
 
 ## Auto-encodeur
