@@ -4,6 +4,11 @@
 
 1. Etudier pas à pas le processus d'entrainement du Perceptron : [Démo web Loria](https://mlweb.loria.fr/book/en/perceptron.html)
 
+- bouton *Step by Step* : un point de donnée est utilisé pour l'entrainement
+- bouton *Complete Epoch* : un ensemble de points de donnée est consommé
+- bouton *Run till convergence* : le processus complet d'entrainement est lancé
+- *Reset* pour recommencer.
+ 
 2. Etudier le processus d'entrainement du Perceptron avec les paramètres suivants : [Démo web Tensorflow](https://playground.tensorflow.org)
    
 - Problème = classification
