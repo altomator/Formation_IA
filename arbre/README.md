@@ -5,7 +5,13 @@ Source : [Plot the decision surface of decision trees trained on the iris datase
 
 *Notebook* : plot_iris_dtc.html
 
-Calculer l'arbre de décision avec le notebook.
+1. Dessiner les aires de décision sur des arbres entraînés sur 2 variables.
+
+ ![Visualisation de l'arbre de décision](https://github.com/altomator/Formation_IA/blob/main/arbre/decisions.png)
+ 
+> Interprétation : on voit que les variables longueur de pétale ou largeur de pétale permettent de prédire intégralement la classe n° 1 (setosa, rouge).
+
+2. Calculer l'arbre de décision complet.
 
 ![Visualisation de l'arbre de décision](https://github.com/altomator/Formation_IA/blob/main/arbre/arbre.png)
 
