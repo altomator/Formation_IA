@@ -70,21 +70,8 @@ Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/reg
 
 <i>Section "B. Evaluation des résultats" du support de cours</i>
 
-<b>Atelier Python : matrice de confusion</b>
-- [Github](https://github.com/altomator/Formation_IA/tree/main/iris)
-- Source : [Evaluate the performance of a classifier with Confusion Matrix](https://developers.google.com/machine-learning/crash-course/linear-regression/parameters-exercise?hl=fr) (developers.google.com/machine-learning)
 
-1. Visualiser le dataset avec [iris_dataset.py ](https://github.com/altomator/Formation_IA/blob/main/iris/iris_dataset.py), en affichant les variables longueur/largeur pour les pétales et les sétales.
-   
-   ![Visualisation des variables pétale (longueur, largeur)](https://github.com/altomator/Formation_IA/blob/main/iris/petal.png)
-
-> L'espèce Setosa est caractérisée par une petite taille de pétales.
-   
-2. Calculer la matrice de confusion avec le [notebook](https://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html) (utiliser JupyterLite - bouton <b>Launch Lite</b> — ou tout autre application compatible)
-
-   ![Visualisation de la matrice de confusion](https://github.com/altomator/Formation_IA/blob/main/iris/matrice.png)
-
-> Interprétation : confusion du modèle entre les espèces versicolor et virginica.
+Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/iris)
 
 
 ## Arbre de décision
