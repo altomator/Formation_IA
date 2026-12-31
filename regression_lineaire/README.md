@@ -8,7 +8,6 @@ Maîtriser le microclimat des collections :  prédire le taux d'humidité relati
 
 *Présentation* : Regression_lineaire_Conservation.pptx
 
-![humidité relative](reg_lin_multiple.jpg "Prédiction humidité relative") 
 
 ## Données
 
@@ -47,7 +46,8 @@ Le code produit :
 Le code couvre :
 - l'entraînement d'une régression linéaire multiple 
 - l'évaluation statistique (R^2, RMSE, MAE), 
-- l'extraction des coefficients pour l'interprétabilité métier 
+- l'extraction des coefficients pour l'interprétabilité métier
+- la prédiction d'un scénario (visite de 90 personnes)
 - la génération de graphiques de diagnostic (valeurs réelles vs prédites et analyse des résidus)
 
 ```
@@ -56,6 +56,10 @@ R² (Variance expliquée)           : 0.866
 RMSE (Erreur quadratique moyenne) : 1.84 % HR
 MAE (Erreur absolue moyenne)      : 1.45 % HR
 ```
+
+![humidité relative](reg_lin_multiple.jpg "Prédiction humidité relative") 
+
+
 
 >Interprétation :
 >
