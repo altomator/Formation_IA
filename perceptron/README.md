@@ -55,7 +55,7 @@ Entraînement d’un Perceptron multicouche avec Keras : 2 couches cachées
 
    ![Réseau](https://github.com/altomator/Formation_IA/blob/main/perceptron/reseau.png)
 
-1. Charger le notebook dans Google Colab (Fic hie/Ouvrir, onglet Github)
+1. Charger le [notebook](https://raw.githubusercontent.com/altomator/Formation_IA/refs/heads/main/perceptron/iris_neural_network.ipynb) dans Google Colab (Fic hie/Ouvrir, onglet Github)
 2. Etudier la construction du réseau de neurones. 
 3. Produire la matrice de confusion.
    
