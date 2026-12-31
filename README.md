@@ -22,6 +22,8 @@
 
 Ajustez les curseurs Slope (pente) et Intercept (biais) pour trouver le modèle linéaire optimal.
 
+- Source : [Régression linéaire polynomiale](https://www.mlvisualization.com/visualizations/polynomial-regression)
+
 
 - Source : [Perte](https://developers.google.com/machine-learning/crash-course/linear-regression/parameters-exercise?hl=fr) 
 
