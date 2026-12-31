@@ -33,6 +33,8 @@ Ajustez les curseurs Weight (pente) et Bias (biais) et évaluez la valeur de per
 
 - Source : [Régression logistique](https://www.mlvisualization.com/visualizations/logistic-regression)
 
+Dataset = Blobs
+
 
 ## Régression linéaire multiple
 
