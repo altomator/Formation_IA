@@ -48,7 +48,7 @@ Etudier le processus d'entrainement d'un Perceptron avec les paramètres suivant
 
 
 <b>Atelier Python : Entrainement d'un Perceptron multicouche avec keras </b>
-- [github](https://github.com/altomator/Formation_IA/tree/main/perceptron)
+
 - Source : [Iris Neural Network](https://github.com/damiannolan/iris-neural-network/blob/master/iris-neural-network.ipynb)
 
 Entraînement d’un Perceptron multicouche avec Keras : 2 couches cachées
