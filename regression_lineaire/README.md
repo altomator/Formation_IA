@@ -8,7 +8,6 @@ Maîtriser le microclimat des collections :  prédire le taux d'humidité relati
 
 *Présentation* : Regression_lineaire_Conservation.pptx
 
-![humidité relative](reg_lin_multiple.jpg "Prédiction humidité relative") 
 
 ## Données
 
@@ -40,22 +39,35 @@ Le code produit :
 
 ### 2. Régression linéaire
    
-*Script* : prediction.py
+*Script Python* : prediction.py
 
 *Notebook* : 2_Conservation_Preventive.ipynb
 
 Le code couvre :
 - l'entraînement d'une régression linéaire multiple 
 - l'évaluation statistique (R^2, RMSE, MAE), 
-- l'extraction des coefficients pour l'interprétabilité métier 
+- l'extraction des coefficients pour l'interprétabilité métier
+- la prédiction d'un scénario (visite de 90 personnes)
 - la génération de graphiques de diagnostic (valeurs réelles vs prédites et analyse des résidus)
 
-Interprétation : 
-- Lecture métier des coefficients : Le modèle permet de quantifier qu'un groupe de 100 visiteurs augmente l'humidité relative d'environ +8,5 %, tandis que l'activation du système CVC la réduit d'environ -4,5 %.
-- Aide à la décision (jauge critique) : Le seuil en pointillés à 55 % HR (norme courante pour les œuvres sur papier ou bois) montre comment transformer une prédiction continue en alerte opérationnelle (ex. : limiter la jauge de visiteurs les jours de forte pluie).
-- Limites de la linéarité : 
-  - inertie thermique des bâtiments anciens (nécessité d'introduire des variables décalées dans le temps / lag features comme l'humidité à \(t-1\)) 
-  - non-linéarité lorsque le système CVC sature.
+```
+=== MÉTRIQUES DE PERFORMANCE (JEU DE TEST) ===
+R² (Variance expliquée)           : 0.866
+RMSE (Erreur quadratique moyenne) : 1.84 % HR
+MAE (Erreur absolue moyenne)      : 1.45 % HR
+```
+
+![humidité relative](reg_lin_multiple.jpg "Prédiction humidité relative") 
+
+
+
+>Interprétation :
+>
+>- Lecture métier des coefficients : Le modèle permet de quantifier qu'un groupe de 100 visiteurs augmente l'humidité relative d'environ +8,5 %, tandis que l'activation du système CVC la réduit d'environ -4,5 %.
+>- Aide à la décision (jauge critique) : Le seuil en pointillés à 55 % HR (norme courante pour les œuvres sur papier ou bois) montre comment transformer une prédiction continue en alerte opérationnelle (ex. : limiter la jauge de visiteurs les jours de forte pluie).
+>- Limites de la linéarité : 
+>   - inertie thermique des bâtiments anciens (nécessité d'introduire des variables décalées dans le temps / lag features comme l'humidité à \(t-1\)) 
+>   - non-linéarité lorsque le système CVC sature.
 
 
 
