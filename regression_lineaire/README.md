@@ -50,6 +50,13 @@ Le code couvre :
 - l'extraction des coefficients pour l'interprétabilité métier 
 - la génération de graphiques de diagnostic (valeurs réelles vs prédites et analyse des résidus)
 
+```
+=== MÉTRIQUES DE PERFORMANCE (JEU DE TEST) ===
+R² (Variance expliquée)           : 0.866
+RMSE (Erreur quadratique moyenne) : 1.84 % HR
+MAE (Erreur absolue moyenne)      : 1.45 % HR
+```
+
 >Interprétation :
 >
 >- Lecture métier des coefficients : Le modèle permet de quantifier qu'un groupe de 100 visiteurs augmente l'humidité relative d'environ +8,5 %, tandis que l'activation du système CVC la réduit d'environ -4,5 %.
