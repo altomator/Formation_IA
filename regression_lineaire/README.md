@@ -40,7 +40,7 @@ Le code produit :
 
 ### 2. Régression linéaire
    
-*Script* : prediction.py
+*Script Python* : prediction.py
 
 *Notebook* : 2_Conservation_Preventive.ipynb
 
