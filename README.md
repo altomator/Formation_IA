@@ -73,6 +73,8 @@ Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/reg
 
 Voir [l'atelier dédié](https://github.com/altomator/Formation_IA/tree/main/iris)
 
+ ![Visualisation des variables pétale (longueur, largeur)](https://github.com/altomator/Formation_IA/blob/main/iris/petal.png)
+
 
 ## Arbre de décision
 
