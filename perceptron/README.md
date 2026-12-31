@@ -48,16 +48,15 @@ Etudier le processus d'entrainement d'un Perceptron avec les paramètres suivant
 
 
 <b>Atelier Python : Entrainement d'un Perceptron multicouche avec keras </b>
-- [github](https://github.com/altomator/Formation_IA/tree/main/perceptron)
+
 - Source : [Iris Neural Network](https://github.com/damiannolan/iris-neural-network/blob/master/iris-neural-network.ipynb)
 
 Entraînement d’un Perceptron multicouche avec Keras : 2 couches cachées
 
    ![Réseau](https://github.com/altomator/Formation_IA/blob/main/perceptron/reseau.png)
 
-1. Télécharger le notebook.
-2. Le charger dans Google Colab.
-3. Etudier la construction du réseau de neurones. 
-4. Produire la matrice de confusion.
+1. Charger le [notebook](https://raw.githubusercontent.com/altomator/Formation_IA/refs/heads/main/perceptron/iris_neural_network.ipynb) dans Google Colab (Fichie/Ouvrir, onglet Github)
+2. Etudier la construction du réseau de neurones. 
+3. Produire la matrice de confusion.
    
    ![Visualisation de la matrice de confusion](https://github.com/altomator/Formation_IA/blob/main/perceptron/matrice.png)
