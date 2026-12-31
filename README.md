@@ -31,6 +31,8 @@ Ajustez les curseurs Weight (pente) et Bias (biais) et évaluez la valeur de per
 
    ![Perte](https://github.com/altomator/Formation_IA/blob/main/ateliers/img/mse.png)
 
+- Source : [Régression logistique](https://www.mlvisualization.com/visualizations/logistic-regression)
+
 
 ## Régression linéaire multiple
 
