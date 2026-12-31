@@ -39,7 +39,9 @@ Noms des espèces :
 
 D'après le [notebook](https://scikit-learn.org/1.4/auto_examples/datasets/plot_iris_dataset.html)
 
-*Script* : plot_iris_dataset.ipynb
+Utiliser JupyterLite ou un environnement local.
+
+*Notebook* : plot_iris_dataset.ipynb
 
  ![Visualisation des variables pétale (longueur, largeur)](https://github.com/altomator/Formation_IA/blob/main/iris/petal.png)
   
